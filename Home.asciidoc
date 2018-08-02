@@ -1,1 +1,4 @@
 Welcome to the https://github.com/Cristie/valence[valence] Wiki.
+
+
+Copyright(c) Christine Sindelar. All Rights Reserved.
